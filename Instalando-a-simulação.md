@@ -36,4 +36,4 @@ Dentro da pasta do recém clonador repositório, executar:
    1. Clonar o pacote para o workspace: https://github.com/LASER-Robotics/Petrobras_Challenge
    1. Build o workspace
 
-
+1. Salve o arquivo como descrito no começo do vídeo: https://www.youtube.com/watch?v=aM0vAr_YDT8&feature=youtu.be
