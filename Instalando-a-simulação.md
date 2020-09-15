@@ -11,7 +11,8 @@ https://github.com/ctu-mrs/uav_core
 Dentro da pasta do recém clonador repositório, executar:
 
       ```bash 
-        $ ./installation/install.sh ```
+        $ ./installation/install.sh 
+      ```
 
     1. Compilar o pacote (na pasta raiz do workspace, executar catkin_make)
 
