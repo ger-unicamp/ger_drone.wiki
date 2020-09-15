@@ -6,6 +6,7 @@ Para instalar o simulador, basta seguir os seguintes passos:
 
    1. Clonar o pacote para seu workspace (para a pasta /src dentro do workspace):
 https://github.com/ctu-mrs/uav_core
+       1. Caso você ainda não tenha criado o workspace, execute o item 3 do tutorial de instalação do ROS: http://wiki.ros.org/pt_BR/ROS/Tutorials/InstallingandConfiguringROSEnvironment)
 
    1. Executar o script para instalar dependências:
 Dentro da pasta do recém clonador repositório, executar:
