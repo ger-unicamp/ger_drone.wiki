@@ -13,6 +13,9 @@ Essa página contém os nós utilizados no projeto, uma breve explicação do se
 
 
 # detecta_base (Python)
+
+Detectas bases da arena utilizando **...**
+
 ## Tópicos Inscritos
 * image_rect_color (sensor_msgs/Image): frame retificado da câmera
 * camera_info (sensor_msgs/Camera_Info): metadados da câmera, matriz de calibração K e coeficientes de distorção
