@@ -14,7 +14,7 @@ Essa página contém os nós utilizados no projeto, uma breve explicação do se
 
 # detecta_base (Python)
 
-Detectas bases da arena utilizando **...**
+Esse nó tem como função localizar a base na arena baseado no uso da câmera inferior do drone, retornando as coordenadas do centro de tal base em relação às coordenadas do drone. Para isso, inicialmente, recebe a imagem captada pela câmera. Em seguida, converte tal imagem para os padrões HSV (Hue, Saturation, Value) a fim de torná-la mais fácil de filtrar (posto que o padrão RGB, para uma imagem do ambiente, restringe a captação de cores de diferentes tons e iluminação). Então, aplica máscaras sobre a foto, extraindo apenas as cores necessárias para a localização da base.
 
 ## Tópicos Inscritos
 * image_rect_color (sensor_msgs/Image): frame retificado da câmera
